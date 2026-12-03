@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1F6F78">
+<meta name="color-scheme" content="light dark">
+<title>Mi Agenda Financiera</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<script>try{var s=JSON.parse(localStorage.getItem('agenda.v1')||'{}').settings||{};document.documentElement.dataset.skin=s.skin||'neutro';if(s.theme&&s.theme!=='auto'){document.documentElement.dataset.theme=s.theme;document.documentElement.dataset.mine='1'}}catch(e){}</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="lock" hidden></div>
+<div id="upd" hidden></div>
+<header id="top"></header>
+<main id="app"></main>
+<nav id="nav"></nav>
+<div id="wiz" hidden></div>
+<div id="tour" hidden></div>
+<div id="toast"></div>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<script src="app.js"></script>
+</body>
+</html>
